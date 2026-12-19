@@ -35,7 +35,9 @@ layout: default
         {% if page.profile.more_info %}
           <div class="more-info">{{ page.profile.more_info }}</div>
           {% if site.scholar_userid %}
-            <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+            <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}" title="Google Scholar"
+              ><i class="ai ai-google-scholar"></i
+            ></a>
           {% endif %}
           {% if site.github_username %}
             <a href="https://github.com/{{ site.github_username }}" title="GitHub"><i class="ai fa-brands fa-github"></i></a>

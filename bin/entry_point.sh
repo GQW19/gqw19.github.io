@@ -6,7 +6,7 @@ CONFIG_FILE=_config.yml
 
 while true; do
 
-  inotifywait -q -e modify,move,create,delete $CONFIG_FILE
+  #inotifywait -q -e modify,move,create,delete $CONFIG_FILE
 
   if [ $? -eq 0 ]; then
  

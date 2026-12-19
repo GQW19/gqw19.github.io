@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Invited to give a talk at MAPRG at [IETF 2024](https://www.ietf.org/meeting/121/) for Seeds of Scanning. 
+Invited to give a talk at MAPRG at [IETF 2024](https://www.ietf.org/meeting/121/) for Seeds of Scanning.
